@@ -1,6 +1,6 @@
 # Wi-Fi Network Access Monitor
 
-## Overview
+# Overview
 
 Wi-Fi Network Access Monitor is a Python-based cybersecurity project designed to discover devices connected to a local network, maintain a trusted inventory of known devices, and detect unauthorized or unknown devices joining the network.
 
@@ -10,27 +10,27 @@ This project demonstrates practical cybersecurity concepts including asset disco
 
 ---
 
-## Features
+# Features
 
-### Network Discovery
+## Network Discovery
 
 * Scans the local network using ARP requests.
 * Identifies active devices on the network.
 * Retrieves IP and MAC addresses.
 
-### Device Inventory Management
+## Device Inventory Management
 
 * Stores trusted devices in a baseline inventory.
 * Maintains device records in JSON format.
 * Allows comparison between current and previous network states.
 
-### Unauthorized Device Detection
+## Unauthorized Device Detection
 
 * Detects newly connected devices.
 * Compares live scan results against the baseline inventory.
 * Flags unknown devices for investigation.
 
-### Security Logging
+## Security Logging
 
 * Records monitoring activities.
 * Logs newly detected devices.
@@ -38,7 +38,7 @@ This project demonstrates practical cybersecurity concepts including asset disco
 
 ---
 
-## Project Structure
+# Project Structure
 
 ```text
 wifi-network-monitor/
@@ -73,20 +73,20 @@ wifi-network-monitor/
 
 ---
 
-## How It Works
+# How It Works
 
-### Step 1: Network Scan
+## Step 1: Network Scan
 
 The scanner sends ARP broadcast requests across the local subnet and collects responses from active devices.
 
-### Step 2: Device Enumeration
+## Step 2: Device Enumeration
 
 For each responding host, the system extracts:
 
 * IP Address
 * MAC Address
 
-### Step 3: Inventory Creation
+## Step 3: Inventory Creation
 
 Discovered devices are stored in a trusted baseline inventory:
 
@@ -99,37 +99,37 @@ Discovered devices are stored in a trusted baseline inventory:
 ]
 ```
 
-### Step 4: Monitoring
+## Step 4: Monitoring
 
 A new scan is performed and compared against the baseline inventory.
 
-### Step 5: Detection
+## Step 5: Detection
 
 Devices not found in the inventory are classified as unauthorized or unknown devices.
 
-### Step 6: Logging
+## Step 6: Logging
 
 Detected devices are logged for future review and auditing.
 
 ---
 
-## Installation
+# Installation
 
-### Clone Repository
+## Clone Repository
 
 ```bash
 git clone https://github.com/Abhishek098/wifi-access-control.git
 cd wifi-access-control
 ```
 
-### Create Virtual Environment
+## Create Virtual Environment
 
 ```bash
 python3 -m venv venv
 source venv/bin/activate
 ```
 
-### Install Dependencies
+## Install Dependencies
 
 ```bash
 pip install scapy
@@ -137,9 +137,9 @@ pip install scapy
 
 ---
 
-## Usage
+# Usage
 
-### Create Baseline Inventory
+## Create Baseline Inventory
 
 ```bash
 sudo /home/<user>/venv/bin/python scanner.py
@@ -151,7 +151,7 @@ This will:
 * Discover devices
 * Save the baseline inventory
 
-### Run Monitoring
+## Run Monitoring
 
 ```bash
 sudo /home/<user>/venv/bin/python monitor.py
@@ -176,7 +176,7 @@ MAC : 9A:E7:C5:A0:C9:37
 
 ---
 
-## Security Concepts Demonstrated
+# Security Concepts Demonstrated
 
 * Asset Discovery
 * Network Enumeration
@@ -189,7 +189,7 @@ MAC : 9A:E7:C5:A0:C9:37
 
 ---
 
-## Future Enhancements
+# Future Enhancements
 
 Planned improvements include:
 
@@ -206,8 +206,7 @@ Planned improvements include:
 * Automated Reporting
 
 ---
-
-## Learning Outcomes
+# Learning Outcomes
 
 Through this project, the following cybersecurity concepts were implemented and practiced:
 
@@ -222,7 +221,7 @@ Through this project, the following cybersecurity concepts were implemented and 
 
 ---
 
-## Author
+# Author
 
 **Abhishek Kunche**
 
