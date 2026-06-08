@@ -219,7 +219,7 @@ Through this project, the following cybersecurity concepts were implemented and 
 * Python Automation
 * Linux-Based Security Operations
 
----
+
 
 # Author
 
